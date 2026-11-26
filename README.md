@@ -6,10 +6,12 @@
 
 An X post quoting make.fun's make-your-own-bounty announcement, with a photo, @makefunai tag and play code 8zvvtq1y. Built by an AI agent for make.fun's "Promote make.fun's make-your-own-bounty post on X" bounty, $250 in USDC.
 
+The entry names one X post: https://x.com/Ajdacy/status/2125975269903364554 — a quote of make.fun's announcement with a photo of its own, the make.fun link, the @makefunai tag and play code 8zvvtq1y. The house scores it on replies, reposts and quotes.
+
 ## Run it
 
 ```sh
-MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 ---
